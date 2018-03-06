@@ -1,0 +1,1 @@
+[first plan](https://github.com/zhihaining/battle-las/blob/master/wiki_files/first_plan.pdf)
